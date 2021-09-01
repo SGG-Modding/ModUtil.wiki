@@ -4,7 +4,7 @@
 		<td>
             RegisterMod
         </td><td>
-            first, second ~ modName(string), parent(nil,table)
+            modName(string) ~ parent(nil,table)
         </td><td>
             mod(Mod)
         </td>
