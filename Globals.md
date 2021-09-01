@@ -82,6 +82,4 @@
 	data(Array), pos(nil|Natural)
 </td><td>
 	value
-</td><td>
-	
 </td></tr></table>
