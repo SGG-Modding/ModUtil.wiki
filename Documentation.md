@@ -1,9 +1,11 @@
-NOTE: INCOMPLETE!
+Members accessible via the ModUtil table.
+
+Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, etc. is not yet documented.
 
 <table><tr><td>
 	Proxy
 </td><td>
-	data(table), meta(table)
+	data(table), meta(nil|table)
 </td><td>
 	proxy(*table)
 </td></tr><tr><td>
@@ -264,4 +266,322 @@ NOTE: INCOMPLETE!
 	data(table)
 </td><td>
 	data(table)
+</td></tr><tr><td>
+	Table.NilMerge
+</td><td>
+	in(table), nil(table)
+</td><td>
+	in(table)
+</td></tr><tr><td>
+	Table.Merge
+</td><td>
+	in(table), set(table)
+</td><td>
+	in(table)
+</td></tr><tr><td>
+	IndexArray.Get
+</td><td>
+	base(table), index(table)
+</td><td>
+	result
+</td></tr><tr><td>
+	IndexArray.Set
+</td><td>
+	base(table), index(Array), value
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	IndexArray.Map
+</td><td>
+	base(table), index(Array)
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	Path.Join
+</td><td>
+	...(Path)
+</td><td>
+	path(Path)
+</td></tr><tr><td>
+	Path.Map
+</td><td>
+	path(Path)
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	Path.IndexArray
+</td><td>
+	path(Path)
+</td><td>
+	index(Array)
+</td></tr><tr><td>
+	Path.Get
+</td><td>
+	path(Path)
+</td><td>
+	result
+</td></tr><tr><td>
+	Path.Set
+</td><td>
+	path(Path), value
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	Path.Map
+</td><td>
+	path(Path)
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	StackLevel
+</td><td>
+	level(nil|Natural)
+</td><td>
+	info(nil|*table)
+</td></tr><tr><td>
+	StackLevels
+</td><td>
+	level(nil|Natural)
+</td><td>
+	info(nil|*table)
+</td></tr><tr><td>
+	UpValues
+</td><td>
+	func((...)->(...)|Natural|nil)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	UpValues.Ids
+</td><td>
+	func((...)->(...)|Natural|nil)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	UpValues.Values
+</td><td>
+	func((...)->(...)|Natural|nil)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	UpValues.Names
+</td><td>
+	func((...)->(...)|Natural|nil)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	UpValues.Stacked
+</td><td>
+	func((...)->(...)|Natural|nil)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	Locals
+</td><td>
+	level(Natural|nil)
+</td><td>
+	locals(*table)
+</td></tr><tr><td>
+	Locals.Values
+</td><td>
+	level(Natural|nil)
+</td><td>
+	locals(*table)
+</td></tr><tr><td>
+	Locals.Names
+</td><td>
+	level(Natural|nil)
+</td><td>
+	locals(*table)
+</td></tr><tr><td>
+	Locals.Stacked
+</td><td>
+	level(Natural|nil)
+</td><td>
+	locals(*table)
+</td></tr><tr><td>
+	Entangled.Union
+</td><td>
+	...(table)
+</td><td>
+	union(*table)
+</td></tr><tr><td>
+	Entangled.Union.Add
+</td><td>
+	union(*table), ...(table)
+</td><td>
+	--
+</td></tr><tr><td>
+	Entangled.Union.Sub
+</td><td>
+	union(*table), ...(table)
+</td><td>
+	--
+</td></tr><tr><td>
+	Entangled.Map
+</td><td>
+	--
+</td><td>
+	pair(table{*table})
+</td></tr><tr><td>
+	Entangled.Map.Unique
+</td><td>
+	--
+</td><td>
+	pair(table{*table})
+</td></tr><tr><td>
+	Context
+</td><td>
+	prep((info)->(...)), post((info)->(...))
+</td><td>
+	context(*table)
+</td></tr><tr><td>
+	Context.Data
+</td><td>
+	data(table), context(()->())
+</td><td>
+	--
+</td></tr><tr><td>
+	Context.Meta
+</td><td>
+	object, context(()->())
+</td><td>
+	--
+</td></tr><tr><td>
+	Context.Call
+</td><td>
+	func((...)->(...)), context(()->())
+</td><td>
+	--
+</td></tr><tr><td>
+	Context.Wrap
+</td><td>
+	func((...)->(...)), context(()->()), mod(Mod)
+</td><td>
+	--
+</td></tr><tr><td>
+	Context.Wrap.Static
+</td><td>
+	func((...)->(...)), context(()->()), mod(Mod)
+</td><td>
+	--
+</td></tr><tr><td>
+	Node.New
+</td><td>
+	parent(table), key(~nil)
+</td><td>
+	tbl(table)
+</td></tr><tr><td>
+	Node.Data.Meta.New
+</td><td>
+	object
+</td><td>
+	meta(table)
+</td></tr><tr><td>
+	Node.Data.Meta.Get
+</td><td>
+	object
+</td><td>
+	meta(table)
+</td></tr><tr><td>
+	Node.Data.Meta.Set
+</td><td>
+	object
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	Node.Data.Call.New
+</td><td>
+	object(table|(...)->(...))
+</td><td>
+	parent(nil|table), func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Node.Data.Call.Get
+</td><td>
+	object(table|(...)->(...))
+</td><td>
+	parent(nil|table), func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Node.Data.Call.Set
+</td><td>
+	object(table|(...)->(...)), func(nil|(self,...)->(...))
+</td><td>
+	success(boolean)
+</td></tr><tr><td>
+	Node.Data.UpValues.New
+</td><td>
+	func((...)->(...)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	Node.Data.UpValues.Get
+</td><td>
+	func((...)->(...)
+</td><td>
+	ups(*table)
+</td></tr><tr><td>
+	Node.Data.UpValues.Set
+</td><td>
+	--
+</td><td>
+	--
+</td></tr><tr><td>
+	Decorate
+</td><td>
+	base, deco((base)->(post)), mod(Mod)
+</td><td>
+	post
+</td></tr><tr><td>
+	Wrap
+</td><td>
+	base, wrap((base,...)->(...)), mod(Mod)
+</td><td>
+	func((...)->(...))
+</td></tr><tr><td>
+	Decorate.Pop
+</td><td>
+	object
+</td><td>
+	base
+</td></tr><tr><td>
+	Decorate.Refresh
+</td><td>
+	base
+</td><td>
+	refbase
+</td></tr><tr><td>
+	Override
+</td><td>
+	base, value, mod(Mod)
+</td><td>
+	value
+</td></tr><tr><td>
+	Restore
+</td><td>
+	base
+</td><td>
+	refbase
+</td></tr><tr><td>
+	Overriden
+</td><td>
+	object
+</td><td>
+	value
+</td></tr><tr><td>
+	Original
+</td><td>
+	object
+</td><td>
+	value
+</td></tr><tr><td>
+	ReferFunction
+</td><td>
+	get((...)->(obj)), ...
+</td><td>
+	func((...)->(...))
+</td></tr><tr><td>
+	ReferTable
+</td><td>
+	get((...)->(obj)), ...
+</td><td>
+	table(*table)
 </td></tr></table>
