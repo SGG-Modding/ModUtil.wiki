@@ -77,7 +77,7 @@ This module has not been refactored, the explicit functions in this module are g
 </td></tr><tr><td>
 	NewMenuYesNo
 </td><td>
-	group(string), close((screen(Screen), button(Button)->()), open((screen(Screen), button(Button)->()), yes(nil|(screen(Screen), button(Button)->()), no(nil|(screen(Screen), button(Button)->()), title(nil|String), body(nil|String), yesText(nil|String), noText(nil|String), icon(nil|String), iconScale(nil|number)
+	group(string), close((screen(Screen), button(Button)->()), open((screen(Screen), button(Button)->()), yes(nil|(screen(Screen), button(Button)->()), no(nil|(screen(Screen), button(Button)->()), title(nil|string), body(nil|string), yesText(nil|string), noText(nil|string), icon(nil|string), iconScale(nil|number)
 </td><td>
 	screen(Screen)
 </td></tr><tr><td>
