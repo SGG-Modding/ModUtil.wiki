@@ -1,1 +1,267 @@
----
+NOTE: INCOMPLETE!
+
+<table><tr><td>
+	Proxy
+</td><td>
+	data(table), meta(table)
+</td><td>
+	proxy(*table)
+</td></tr><tr><td>
+	Raw
+</td><td>
+	obj(table)
+</td><td>
+	raw(*table)
+</td></tr><tr><td>
+	Callable
+</td><td>
+	obj(table|((...)->(...)))
+</td><td>
+	callable(boolean)
+</td></tr><tr><td>
+	Callable.Get
+</td><td>
+	obj(table|((...)->(...)))
+</td><td>
+	parent(nil|table), func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Callable.Set
+</td><td>
+	obj(table) func(nil|(self,...)->(...))
+</td><td>
+	parent(nil|*table), func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Callable.Map
+</td><td>
+	obj(table) func(nil|(self,...)->(...))
+</td><td>
+	parent(nil|*table), func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Callable.Func.Get
+</td><td>
+	obj(table|((...)->(...)))
+</td><td>
+	func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Callable.Func.Set
+</td><td>
+	obj(table) func(nil|(self,...)->(...))
+</td><td>
+	func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Callable.Func.Map
+</td><td>
+	obj(table) func(nil|(self,...)->(...))
+</td><td>
+	func(nil|(self,...)->(...))
+</td></tr><tr><td>
+	Args.Map
+</td><td>
+	map((in)->(out)), ...
+</td><td>
+	...
+</td></tr><tr><td>
+	Args.Take
+</td><td>
+	n(Natural), ...
+</td><td>
+	...
+</td></tr><tr><td>
+	Args.Drop
+</td><td>
+	n(Natural), ...
+</td><td>
+	...
+</td></tr><tr><td>
+	Table.Map
+</td><td>
+	tbl(table), map((in)->(out))
+</td><td>
+	out(tbl)
+</td></tr><tr><td>
+	Table.Mutate
+</td><td>
+	tbl(table), map((in)->(out))
+</td><td>
+	--
+</td></tr><tr><td>
+	Table.Replace
+</td><td>
+	target(table), data(table)
+</td><td>
+	--
+</td></tr><tr><td>
+	Table.UnKeyed
+</td><td>
+	in(table)
+</td><td>
+	keyed(boolean)
+</td></tr><tr><td>
+	String.Join
+</td><td>
+	sep(string), ...(string)
+</td><td>
+	out(string)
+</td></tr><tr><td>
+	String.Chunk
+</td><td>
+	text(string), chunkSize(Natural), maxChunks(Natural)
+</td><td>
+	chunks(Array{string})
+</td></tr><tr><td>
+	ToString
+</td><td>
+	object
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Address
+</td><td>
+	object(table|(...)->(...)|thread|userdata)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Static
+</td><td>
+	object(table|(...)->(...)|thread|userdata)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Value
+</td><td>
+	object
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Key
+</td><td>
+	object
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.TableKeys
+</td><td>
+	object(table)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Shallow
+</td><td>
+	object
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Deep
+</td><td>
+	object, seen(nil|table)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Deep.NoNamespaces
+</td><td>
+	object, seen(nil|table)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	ToString.Deep.Namespaces
+</td><td>
+	object, seen(nil|table)
+</td><td>
+	repr(string)
+</td></tr><tr><td>
+	Print
+</td><td>
+	...
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.ToFile
+</td><td>
+	file(string|File), ...
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.Debug
+</td><td>
+	...
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.Traceback
+</td><td>
+	level(Natural|nil)
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.DebugInfo
+</td><td>
+	level(Natural|nil)
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.Namespaces
+</td><td>
+	level(Natural|nil)
+</td><td>
+	--
+</td></tr><tr><td>
+	Print.Variables
+</td><td>
+	level(Natural|nil)
+</td><td>
+	--
+</td></tr><tr><td>
+	DebugCall
+</td><td>
+	func((...)->(...)), ...
+</td><td>
+	...
+</td></tr><tr><td>
+	Array.Slice
+</td><td>
+	state(Array), start(Integer|nil), stop(Integer|nil), step(Integer|nil)
+</td><td>
+	slice(Array)
+</td></tr><tr><td>
+	Array.Copy
+</td><td>
+	data(Array)
+</td><td>
+	copy(Array)
+</td></tr><tr><td>
+	Array.Join
+</td><td>
+	...(Array)
+</td><td>
+	out(Array)
+</td></tr><tr><td>
+	Table.Copy
+</td><td>
+	data(table)
+</td><td>
+	copy(table)
+</td></tr><tr><td>
+	Table.Copy.Deep
+</td><td>
+	data(table)
+</td><td>
+	copy(table)
+</td></tr><tr><td>
+	Table.Clear
+</td><td>
+	data(table)
+</td><td>
+	data(table)
+</td></tr><tr><td>
+	Table.Transpose
+</td><td>
+	data(table)
+</td><td>
+	flipped(table)
+</td></tr><tr><td>
+	Table.Flip
+</td><td>
+	data(table)
+</td><td>
+	data(table)
+</td></tr></table>
