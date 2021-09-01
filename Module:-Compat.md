@@ -54,7 +54,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td></tr><tr><td>
 	JoinStrings
 </td><td>
-	...(string)
+	sep(string), ...(string)
 </td><td>
 	out(string)
 </td></tr><tr><td>
