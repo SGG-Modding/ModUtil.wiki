@@ -370,7 +370,7 @@
         </td>
     </tr><tr>
         <td>
-            ModUtil.BaseOverrideWithinFunction
+            BaseOverrideWithinFunction
         </td><td>
             path(Path), env(Path), value, mod(Mod)
         </td><td>
