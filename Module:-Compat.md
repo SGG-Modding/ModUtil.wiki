@@ -126,7 +126,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td></tr><tr><td>
 	SafeSet
 </td><td>
-	base(table), index(array), value
+	base(table), index(Array), value
 </td><td>
 	success(boolean)
 </td></tr><tr><td>
