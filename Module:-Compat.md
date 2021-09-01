@@ -74,7 +74,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td><td>
 	in(table)
 </td><td>
-	isKeyed(boolean)
+	keyed(boolean)
 </td></tr><tr><td>
 	PrintToFile
 </td><td>
