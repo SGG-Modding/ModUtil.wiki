@@ -1,5 +1,3 @@
-**ModUtil is still undergoing many changes, this documentation has not yet been updated**
-
 ## Module Contents
 
 ### Variables
