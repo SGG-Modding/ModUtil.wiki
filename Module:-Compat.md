@@ -168,7 +168,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td></tr><tr><td>
 	WrapFunction
 </td><td>
-	base(table), index(Array), wrap((base, ...)->(...)), mod(Mod)
+	base(table), index(Array), wrap((base,...)->(...)), mod(Mod)
 </td><td>
 	success(boolean)
 </td></tr><tr><td>
