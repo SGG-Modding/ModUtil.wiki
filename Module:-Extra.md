@@ -21,7 +21,7 @@ Members accessible via the ModUtil table
 </td></tr><tr><td>
 	IndexArray.Decorate
 </td><td>
-	base(table), index(Array), func((base)->((...)->(...))), mod(Mod)
+	base(table), index(Array), deco((base)->(post)), mod(Mod)
 </td><td>
 	success(boolean)
 </td></tr><tr><td>
@@ -93,7 +93,7 @@ Members accessible via the ModUtil table
 </td></tr><tr><td>
 	Path.Decorate
 </td><td>
-	path(Path), func((base)->((...)->(...))), mod(Mod)
+	path(Path), deco((base)->(post)), mod(Mod)
 </td><td>
 	success(boolean)
 </td></tr><tr><td>
