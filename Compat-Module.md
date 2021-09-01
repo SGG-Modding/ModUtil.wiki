@@ -1,3 +1,7 @@
+This module contains a namespace of deprecated or refactored interfaces.
+
+The members of this module are accessible from the ModUtil.Compat table directly, but also from the ModUtil table as well.
+This way old mods using this outdated interface will not immediately break in most cases.
 
 <table>
     <tr>
