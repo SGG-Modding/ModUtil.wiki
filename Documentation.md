@@ -2,6 +2,17 @@ Members accessible via the ModUtil table.
 
 Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, etc. is not yet documented.
 
+Base lua types: nil, boolean, number, string, table, thread, userdata, function (shown as type (ARGUMENTS)->(RETURNS))   
+Extra types defined for greater specificity:    
+* Natural: 1,2,3... (positive integers)   
+* Integer: ...-2,-1,0,-1,2... (integers)   
+* Array: tables with only Natural keys and all such keys between 1 and #table inclusive are not nil   
+* Path: String keys joined by single periods to mimic the shape of nested table fields   
+* Mod: A table registered as a mod, produced by ModUtil.Mod.Register   
+* Button, Obstacle, Screen, Screen.Component: Hades specific objects   
+
+The following show the type signatures of the various functions.   
+
 <table><tr><td>
 	Proxy
 </td><td>
