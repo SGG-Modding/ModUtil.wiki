@@ -29,13 +29,13 @@ Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, 
 </td></tr><tr><td>
 	Callable.Set
 </td><td>
-	obj(table) func(nil|(self,...)->(...))
+	obj(table), func(nil|(self,...)->(...))
 </td><td>
 	parent(nil|*table), func(nil|(self,...)->(...))
 </td></tr><tr><td>
 	Callable.Map
 </td><td>
-	obj(table) func(nil|(self,...)->(...))
+	obj(table), func(nil|(self,...)->(...))
 </td><td>
 	parent(nil|*table), func(nil|(self,...)->(...))
 </td></tr><tr><td>
@@ -47,13 +47,13 @@ Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, 
 </td></tr><tr><td>
 	Callable.Func.Set
 </td><td>
-	obj(table) func(nil|(self,...)->(...))
+	obj(table), func(nil|(self,...)->(...))
 </td><td>
 	func(nil|(self,...)->(...))
 </td></tr><tr><td>
 	Callable.Func.Map
 </td><td>
-	obj(table) func(nil|(self,...)->(...))
+	obj(table), func(nil|(self,...)->(...))
 </td><td>
 	func(nil|(self,...)->(...))
 </td></tr><tr><td>
