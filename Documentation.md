@@ -54,6 +54,18 @@ Extra types defined for greater specificity:
 	*table
 </td><td>
 	Map from name to associated object (name is part of the object's string representation)
+</td></tr><tr><td>
+	<a id="user-content-data-nodedata" href="#data-nodedata" aria-hidden="true">Node.Data</a>
+</td><td>
+	*table
+</td><td>
+	Collection of traversal nodes for use as special keys in index arrays
+</td></tr><tr><td>
+	<a id="user-content-data-nodeinverse" href="#data-nodeinverse" aria-hidden="true">Node.Inverse</a>
+</td><td>
+	*table
+</td><td>
+	Lookup table of traversal nodes to distinguish them from regular keys
 </td></tr></table><table><tr><td>
 	<a id="user-content-func-proxy" href="#func-proxy" aria-hidden="true">Proxy</a>
 </td><td>
