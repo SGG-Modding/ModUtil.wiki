@@ -5,9 +5,9 @@ Mod Utility is used by the [format](https://github.com/SGG-Modding/sgg-mod-forma
 Content:
 * [Documentation](Documentation)
 * [Globals](Globals)
-* [Module:-Main](Module:-Main)
-* [Module:-Extra](Module:-Extra)
-* [Module:-Hades](Module:-Hades)
-* [Module:-Compat](Module:-Compat)
+* [Module: Main](Module%3A%20Main)
+* [Module: Extra](Module%3A%20Extra)
+* [Module: Hades](Module%3A%20Hades)
+* [Module: Compat](Module%3A%20Compat)
 
 The source for this wiki is in a [separate repository](https://github.com/SGG-Modding/sgg-mod-modutil-documentation)
