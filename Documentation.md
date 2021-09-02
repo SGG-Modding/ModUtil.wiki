@@ -1,9 +1,5 @@
-# Mod Utility
-
-Members accessible via the ModUtil table.
-
----
 ## Components
+* [Interface](#interface)
 * [Globals](Globals)
 * [Module: Main](Module%3A%20Main)
 * [Module: Extra](Module%3A%20Extra)
@@ -29,6 +25,8 @@ Extra types defined for greater specificity:
 * Button, Obstacle, Screen, Screen.Component: Hades specific objects   
 
 ## Interface
+
+Members accessible via the ModUtil table.
 
 <table><tr><td>
 	<a id="user-content-data-modsdata" href="#data-modsdata" aria-hidden="true">Mods.Data</a>
