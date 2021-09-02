@@ -5,35 +5,35 @@ This module relates to operations that rely on being performed after Main.lua fi
 <table><tr><td>
 	Mod.Register
 </td><td>
-	modName(string) ~ parent(nil|table)
+	<code>modName</code>(string) ~ <code>parent</code>(nil|table)
 </td><td>
-	mod(Mod)
+	<code>mod</code>(Mod)
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Creates a new table with ModUtil.Mod as its fallback metamethod, and assigns it to the field [modName] in the parent (or global) table, and associates the path to the table in ModUtil.Identifiers
+	Creates a new table <code>mod</code> with <code>ModUtil.Mod</code> as its fallback metamethod, and assigns it to the field [<code>modName</code>] in the <code>parent</code> (or global) table, and associates the path to the table in <code>ModUtil.Identifiers</code>
 </td></tr><tr><td>
 	Entangled.ModData
 </td><td>
-	value(table)
+	<code>value</code>(table)
 </td><td>
-	proxy(*table)
+	<code>proxy</code>(*table)
 </td></tr><tr><td>
 	Mod.Data
 </td><td>
-	mod(Mod)
+	<code>mod</code>(Mod)
 </td><td>
-	modData(*table)
+	<code>modData</code>(*table)
 </td></tr><tr><td>
 	LoadOnce
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	CancelLoadOnce
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td><td>
-	--
+	
 </td></tr></table>
