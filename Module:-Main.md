@@ -35,13 +35,21 @@ This module relates to operations that rely on being performed after "Content/Sc
 </td></tr><tr><td>
 	<a id="user-content-functions-loadonce" href="#functions-loadonce" aria-hidden="true">LoadOnce</a>
 </td><td>
-	<code>func</code>((...)->(...))
+	<code>func</code>((<code>args</code>)->())
 </td><td>
 	
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Enlists <code>func</code> to be called once on the next <code>OnAnyLoad</code> trigger
+</td></tr><tr><td>
 	<a id="user-content-functions-cancelloadonce" href="#functions-cancelloadonce" aria-hidden="true">CancelLoadOnce</a>
 </td><td>
-	<code>func</code>((...)->(...))
+	<code>func</code>((<code>args</code>)->())
 </td><td>
 	
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Cancels the enlistment of <code>func</code> so it does not get called on the next <code>OnAnyLoad</code> trigger
 </td></tr></table>
