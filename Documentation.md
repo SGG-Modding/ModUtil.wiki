@@ -42,6 +42,18 @@ Extra types defined for greater specificity:
 	*table
 </td><td>
 	Map from mod object to path for registered mods
+</td></tr><tr><td>
+	<a id="user-content-data-identifiersdata" href="#data-identifiersdata" aria-hidden="true">Identifiers.Data</a>
+</td><td>
+	*table
+</td><td>
+	Map from object to associated name (name is part of the object's string representation)
+</td></tr><tr><td>
+	<a id="user-content-data-identifiersinverse" href="#data-identifiersinverse" aria-hidden="true">Identifiers.Inverse</a>
+</td><td>
+	*table
+</td><td>
+	Map from name to associated object (name is part of the object's string representation)
 </td></tr></table><table><tr><td>
 	<a id="user-content-func-proxy" href="#func-proxy" aria-hidden="true">Proxy</a>
 </td><td>
