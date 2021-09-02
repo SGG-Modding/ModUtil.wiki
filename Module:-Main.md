@@ -9,7 +9,6 @@ This module relates to operations that rely on being performed after Main.lua fi
 </td><td>
 	mod(Mod)
 </td></tr><tr><td>
-	</td><td>
 </td><td colspan="2">
 	Creates a new table with ModUtil.Mod as its fallback metamethod, and assignes it to the field [modName] in the parent (or global) table, and associates the path to the table as an identifier of it.
 </td></tr><tr><td>
