@@ -29,6 +29,14 @@ Extra types defined for greater specificity:
 ## Interface
 
 <table><tr><td>
+	<a id="user-content-tables-modsdata" href="#tables-modsdata" aria-hidden="true">Mods.Data</a>
+</td><td colspan="2">
+	Map from mod path to mod object for registered mods
+</td></tr><tr><td>
+	<a id="user-content-tables-modsinverse" href="#tables-modsinverse" aria-hidden="true">Mods.Inverse</a>
+</td><td colspan="2">
+	Map from mod object to mod path for registered mods
+</td></tr></table><table><tr><td>
 	<a id="user-content-functions-proxy" href="#functions-proxy" aria-hidden="true">Proxy</a>
 </td><td>
 	<code>data</code>(table), <code>meta</code>(nil|table)
