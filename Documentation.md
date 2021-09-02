@@ -14,7 +14,7 @@ Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, 
 
 ## Notation
 
-Base lua types: nil, boolean, number, string, thread, userdata, table (with modifiers for [KEYTYPES]{VALUETYPES}) function (shown as type (ARGUMENTS)->(RETURNS))   
+Base lua types: nil, boolean, number, string, thread, userdata, table (with [KEYTYPES] and {VALUETYPES}), function (shown as type (ARGUMENTS)->(RETURNS))   
 Extra types defined for greater specificity:
 * ~nil: anything that isn't nil    
 * *table: a table with a modified metatable
