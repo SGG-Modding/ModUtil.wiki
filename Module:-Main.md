@@ -3,7 +3,7 @@ Members accessible via the ModUtil table
 This module relates to operations that rely on being performed after Main.lua finishes.
 
 <table><tr><td>
-	<a id="user-content-modregister" href="#modregister" aria-hidden="true">Mod.Register</a>
+	<a id="user-content-functions-modregister" href="#functions-modregister" aria-hidden="true">Mod.Register</a>
 </td><td>
 	<code>modName</code>(string) ~ <code>parent</code>(nil|table)
 </td><td>
@@ -13,25 +13,25 @@ This module relates to operations that rely on being performed after Main.lua fi
 </td><td colspan="2">
 	Creates a new table <code>mod</code> with <code>ModUtil.Mod</code> as its fallback metamethod, and assigns it to the field [<code>modName</code>] in the <code>parent</code> (or global) table, and associates the path to the table in <code>ModUtil.Identifiers</code>
 </td></tr><tr><td>
-	<a id="user-content-entangledmoddata" href="#entangledmoddata" aria-hidden="true">Entangled.ModData</a>
+	<a id="user-content-functions-entangledmoddata" href="#functions-entangledmoddata" aria-hidden="true">Entangled.ModData</a>
 </td><td>
 	<code>value</code>(table)
 </td><td>
 	<code>proxy</code>(*table)
 </td></tr><tr><td>
-	<a id="user-content-moddata" href="#moddata" aria-hidden="true">Mod.Data</a>
+	<a id="user-content-functions-moddata" href="#functions-moddata" aria-hidden="true">Mod.Data</a>
 </td><td>
 	<code>mod</code>(Mod)
 </td><td>
 	<code>modData</code>(*table)
 </td></tr><tr><td>
-	<a id="user-content-loadonce" href="#loadonce" aria-hidden="true">LoadOnce</a>
+	<a id="user-content-functions-loadonce" href="#functions-loadonce" aria-hidden="true">LoadOnce</a>
 </td><td>
 	<code>func</code>((...)->(...))
 </td><td>
 	
 </td></tr><tr><td>
-	<a id="user-content-cancelloadonce" href="#cancelloadonce" aria-hidden="true">CancelLoadOnce</a>
+	<a id="user-content-functions-cancelloadonce" href="#functions-cancelloadonce" aria-hidden="true">CancelLoadOnce</a>
 </td><td>
 	<code>func</code>((...)->(...))
 </td><td>
