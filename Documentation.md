@@ -26,8 +26,7 @@ Extra types defined for greater specificity:
 * File: file userdata (used by the io package)
 * Button, Obstacle, Screen, Screen.Component: Hades specific objects   
 
-## Functions
-The following show the type signatures of the various functions.   
+## Interface
 
 <table><tr><td>
 	<a id="user-content-functions-proxy" href="#functions-proxy" aria-hidden="true">Proxy</a>
