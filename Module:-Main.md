@@ -1,6 +1,6 @@
-Members accessible via the ModUtil table
+Members accessible via the `ModUtil` table
 
-This module relates to operations that rely on being performed after Main.lua finishes.
+This module relates to operations that rely on being performed after "Content/Scripts/Main.lua" finishes.
 
 <table><tr><td>
 	<a id="user-content-functions-modregister" href="#functions-modregister" aria-hidden="true">Mod.Register</a>
