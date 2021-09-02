@@ -11,6 +11,7 @@ Extra types defined for greater specificity:
 * Array: tables with only Natural keys and all such keys between 1 and #table inclusive are not nil   
 * Path: String keys joined by single periods to mimic the shape of nested table fields   
 * Mod: A table registered as a mod, produced by ModUtil.Mod.Register   
+* File: file userdata (used by the io package)
 * Button, Obstacle, Screen, Screen.Component: Hades specific objects   
 
 The following show the type signatures of the various functions.   
