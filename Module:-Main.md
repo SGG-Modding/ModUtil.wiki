@@ -51,5 +51,5 @@ This module relates to operations that rely on being performed after "Content/Sc
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Cancels the enlistment of <code>func</code> so it does not get called on the next <code>OnAnyLoad</code> trigger
+	Cancels the enlistment of <code>func</code> by <code>ModUtil.LoadOnce</code>
 </td></tr></table>
