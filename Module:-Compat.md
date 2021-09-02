@@ -6,283 +6,283 @@ This way old mods using this outdated interface will not immediately break in mo
 <table><tr><td>
 	RegisterMod
 </td><td>
-	modName(string) ~ parent(nil|table)
+	<code>modName</code>(string) ~ <code>parent</code>(nil|table)
 </td><td>
-	mod(Mod)
+	<code>mod</code>(Mod)
 </td></tr><tr><td>
 	ValueString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	KeyString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	TableKeysString
 </td><td>
-	object(table)
+	<code>object</code>(table)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToShallowString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToDeepString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToDeepNoNamespacesString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToDeepNamespacesString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	JoinStrings
 </td><td>
-	sep(string), ...(string)
+	<code>sep</code>(string), ...(string)
 </td><td>
-	out(string)
+	<code>out</code>(string)
 </td></tr><tr><td>
 	ChunkText
 </td><td>
-	text(string), chunkSize(Natural), maxChunks(Natural)
+	<code>text</code>(string), <code>chunkSize</code>(Natural), <code>maxChunks</code>(Natural)
 </td><td>
-	chunks(Array{string})
+	<code>chunks</code>(Array{string})
 </td></tr><tr><td>
 	ReplaceTable
 </td><td>
-	target(table), data(table)
+	<code>target</code>(table), <code>data</code>(table)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	IsUnKeyed
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td><td>
-	keyed(boolean)
+	<code>keyed</code>(boolean)
 </td></tr><tr><td>
 	PrintToFile
 </td><td>
 	...(string)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	DebugPrint
 </td><td>
 	...(string)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintTraceback
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintNamespaces
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintVariables
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Slice
 </td><td>
-	state(Array), start(Integer|nil), stop(Integer|nil), step(Integer|nil)
+	<code>state</code>(Array), <code>start</code>(Integer|nil), <code>stop</code>(Integer|nil), <code>step</code>(Integer|nil)
 </td><td>
-	slice(Array)
+	<code>slice</code>(Array)
 </td></tr><tr><td>
 	NewTable
 </td><td>
-	parent(table), key(~nil)
+	<code>parent</code>(table), <code>key</code>(~nil)
 </td><td>
-	tbl(table)
+	<code>tbl</code>(table)
 </td></tr><tr><td>
 	SafeGet
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	result
+	<code>result</code>
 </td></tr><tr><td>
 	SafeSet
 </td><td>
-	base(table), index(Array), value
+	<code>base</code>(table), <code>index</code>(Array), <code>value</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	MapNilTable
 </td><td>
-	in(table), nil(table)
+	<code>in</code>(table), <code>nil</code>(table)
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td></tr><tr><td>
 	MapSetTable
 </td><td>
-	in(table), set(table)
+	<code>in</code>(table), <code>set</code>(table)
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td></tr><tr><td>
 	JoinIndexArrays
 </td><td>
 	...(Array)
 </td><td>
-	out(Array)
+	<code>out</code>(Array)
 </td></tr><tr><td>
 	PathToIndexArray
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	index(Array)
+	<code>index</code>(Array)
 </td></tr><tr><td>
 	PathGet
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	PathSet
 </td><td>
-	path(Path), value
+	<code>path</code>(Path), <code>value</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	WrapFunction
 </td><td>
-	base(table), index(Array), wrap((base,...)->(...)), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>wrap</code>((<code>base</code>,...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	RewrapFunction
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	UnwrapFunction
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	WrapBaseFunction
 </td><td>
-	path(Path), wrap((base, ...)->(...)), mod(Mod)
+	<code>path</code>(Path), <code>wrap</code>((<code>base</code>, ...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	RewrapBaseFunction
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	UnwrapBaseFunction
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	BaseOverride
 </td><td>
-	path(Path), value
+	<code>path</code>(Path), <code>value</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	GetOriginalValue
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	GetOriginalBaseValue
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	RawInterface
 </td><td>
-	object(table)
+	<code>object</code>(table)
 </td><td>
-	raw(*table)
+	<code>raw</code>(*table)
 </td></tr><tr><td>
 	MapVars
 </td><td>
-	map((in)->(out)), ...
+	<code>map</code>((in)->(out)), ...
 </td><td>
 	...
 </td></tr><tr><td>
 	StackedUpValues
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	StackedLocals
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	LocalValues
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	LocalNames
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	GetBaseBottomUpValues
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	MapTable
 </td><td>
-	map((in)->(out)), data(table)
+	<code>map</code>((<code>in</code>)->(<code>out</code>)), <code>data</code>(table)
 </td><td>
-	mapped(table)
+	<code>mapped</code>(table)
 </td></tr><tr><td>
 	WrapWithinFunction
 </td><td>
-	base(table), index(Array), env(Array), wrap((base, ...)->(...)), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>env</code>(Array), <code>wrap</code>((<code>base</code>, ...)->(...)), mod(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	WrapBaseWithinFunction
 </td><td>
-	path(Path), env(Path), wrap((base, ...)->(...)), mod(Mod)
+	<code>path</code>(Path), <code>env</code>(Path), <code>wrap</code>((<code>base</code>, ...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	BaseOverrideWithinFunction
 </td><td>
-	path(Path), env(Path), value, mod(Mod)
+	<code>path</code>(Path), <code>env</code>(Path), <code>value</code>, <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr></table>
