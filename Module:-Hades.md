@@ -5,91 +5,91 @@ This module has not been refactored, the explicit functions in this module are g
 <table><tr><td>
 	CloseMenu
 </td><td>
-	screen(Screen), button(Button)
+	<code>screen</code>(Screen), <code>button</code>(Button)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	OpenMenu
 </td><td>
-	group(string), close((screen(Screen), button(Button)->()), open((screen(Screen), button(Button)->())
+	<code>group</code>(string), <code>close</code>((<code>screen</code>(Screen), <code>button</code>(Button)->()), <code>open</code>((<code>screen</code>(Screen), <code>button</code>(Button)->())
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td></tr><tr><td>
 	DimMenu
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	UndimMenu
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PostOpenMenu
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td></tr><tr><td>
 	GetMenuScreen
 </td><td>
-	group(string)
+	<code>group</code>(string)
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td></tr><tr><td>
 	PrintDisplay
 </td><td>
-	text, delay(nil|number), color(nil|Color)
+	<code>text</code>, <code>delay</code>(nil|number), <code>color</code>(nil|Color)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintOverhead
 </td><td>
-	text, delay(nil|number), color(nil|Color), dest(Obstacle)
+	<code>text</code>, <code>delay</code>(nil|number), <code>color</code>(nil|Color), <code>dest</code>(Obstacle)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	ClosePrintStack
 </td><td>
-	--
+	
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	OrderPrintStack
 </td><td>
-	screen(Screen), components(Screen.Components)
+	<code>screen</code>(Screen), <code>components</code>(Screen.Components)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintStack
 </td><td>
-	text, delay(nil|number), color(nil|Color), bgcol(nil|Color), fontsize(nil|Natural), font(nil|string), sound(nil|string)
+	<code>text</code>, <code>delay</code>(nil|number), <code>color</code>(nil|Color), <code>bgcol</code>(nil|Color), <code>fontsize</code>(nil|Natural), <code>font</code>(nil|string), <code>sound</code>(nil|string)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	PrintStackChunks
 </td><td>
-	text, linespan(nil|Natural), delay(nil|number), color(nil|Color), bgcol(nil|Color), fontsize(nil|Natural), font(nil|string), sound(nil|string)
+	<code>text</code>, <code>linespan</code>(nil|Natural), <code>delay</code>(nil|number), <code>color</code>(nil|Color), <code>bgcol</code>(nil|Color), <code>fontsize</code>(nil|Natural), <code>font</code>(nil|string), <code>sound</code>(nil|string)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	NewMenuYesNo
 </td><td>
-	group(string), close((screen(Screen), button(Button)->()), open((screen(Screen), button(Button)->()), yes(nil|(screen(Screen), button(Button)->()), no(nil|(screen(Screen), button(Button)->()), title(nil|string), body(nil|string), yesText(nil|string), noText(nil|string), icon(nil|string), iconScale(nil|number)
+	<code>group</code>(string), <code>close</code>((<code>screen</code>(Screen), <code>button</code>(Button)->()), <code>open</code>((<code>screen</code>(Screen), <code>button</code>(Button)->()), <code>yes</code>(nil|(<code>screen</code>(Screen), <code>button</code>(Button)->()), <code>no</code>(nil|(<code>screen</code>(Screen), <code>button</code>(Button)->()), <code>title</code>(nil|string), <code>body</code>(nil|string), <code>yesText</code>(nil|string), <code>noText</code>(nil|string), <code>icon</code>(nil|string), <code>iconScale</code>(nil|number)
 </td><td>
-	screen(Screen)
+	<code>screen</code>(Screen)
 </td></tr><tr><td>
 	CloseMenuYesNo
 </td><td>
-	screen(Screen), button(Button)
+	<code>screen</code>(Screen), <code>button</code>(Button)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	RandomElement
 </td><td>
-	data(table), rng(Rng)
+	<code>data</code>(table), <code>rng</code>(Rng)
 </td><td>
-	element
+	<code>element</code>
 </td></tr></table>
