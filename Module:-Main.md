@@ -19,11 +19,19 @@ This module relates to operations that rely on being performed after Main.lua fi
 </td><td>
 	<code>proxy</code>(*table)
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Returns a <code>proxy</code> for the <code>value</code> such that any operations on the <code>proxy</code> preserve the save-safety (in Hades) of the <code>value</code> table
+</td></tr><tr><td>
 	<a id="user-content-functions-moddata" href="#functions-moddata" aria-hidden="true">Mod.Data</a>
 </td><td>
 	<code>mod</code>(Mod)
 </td><td>
-	<code>modData</code>(*table)
+	<code>proxy</code>(*table)
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Retrieves a <code>proxy</code> for the saved data table (value in the <code>ModData</code> global table) corresponding to the <code>mod</code> (creates the data table (and <code>ModData</code>) if it doesn't yet exist) via <code>ModUtil.Entangled.ModData</code>
 </td></tr><tr><td>
 	<a id="user-content-functions-loadonce" href="#functions-loadonce" aria-hidden="true">LoadOnce</a>
 </td><td>
