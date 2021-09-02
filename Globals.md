@@ -1,85 +1,85 @@
 <table><tr><td>
 	rawnext
 </td><td>
-	obj(table) key
+	<code>obj</code>(table) <code>key</code>
 </td><td>
-	key, value
+	<code>key</code>, <code>value</code>
 </td></tr><tr><td>
 	next
 </td><td>
-	obj(table) key
+	<code>obj</code>(table) <code>key</code>
 </td><td>
-	key, value
+	<code>key</code>, <code>value</code>
 </td></tr><tr><td>
 	rawpairs
 </td><td>
-	obj(table)
+	<code>obj</code>(table)
 </td><td>
-	iter((obj(table),key)->(key,value)), obj(table)
+	<code>iter</code>((<code>obj</code>(table),<code>key</code>)->(<code>key</code>,<code>value</code>)), <code>obj</code>(table)
 </td></tr><tr><td>
 	qrawpairs
 </td><td>
-	obj(table)
+	<code>obj</code>(table)
 </td><td>
-	iter((obj(table),key)->(key,value)), obj(table)
+	<code>iter</code>((<code>obj</code>(table),<code>key</code>)->(<code>key</code>,<code>value</code>)), <code>obj</code>(table)
 </td></tr><tr><td>
 	rawinext
 </td><td>
-	obj(table) idx(nil|Natural)
+	<code>obj</code>(table), <code>idx</code>(nil|Natural)
 </td><td>
-	idx(nil|Natural), value
+	<code>idx</code>(nil|Natural), <code>value</code>
 </td></tr><tr><td>
 	inext
 </td><td>
-	obj(table) idx(nil|Natural)
+	<code>obj</code>(table), <code>idx</code>(nil|Natural)
 </td><td>
-	idx(nil|Natural), value
+	<code>idx</code>(nil|Natural), <code>value</code>
 </td></tr><tr><td>
 	rawipairs
 </td><td>
-	obj(table)
+	<code>obj</code>(table)
 </td><td>
-	iter((obj(table),idx(nil|Natural))->(idx(nil|Natural),value)), obj(table)
+	<code>iter</code>((<code>obj</code>(table),<code>idx</code>(nil|Natural))->(<code>idx</code>(nil|Natural),<code>value</code>)), <code>obj</code>(table)
 </td></tr><tr><td>
 	qrawipairs
 </td><td>
-	obj(table)
+	<code>obj</code>(table)
 </td><td>
-	iter((obj(table),idx(nil|Natural))->(idx(nil|Natural),value)), obj(table)
+	<code>iter</code>((<code>obj</code>(table),<code>idx</code>(nil|Natural))->(<code>idx</code>(nil|Natural),<code>value</code>)), <code>obj</code>(table)
 </td></tr><tr><td>
 	getfenv
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td><td>
-	env(nil|table)
+	<code>env</code>(nil|table)
 </td></tr><tr><td>
 	setfenv
 </td><td>
-	func((...)->(...)) env(table)
+	<code>func</code>((...)->(...)) <code>env</code>(table)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	table.rawinsert
 </td><td>
-	data(Array), pos(nil|Natural) ~ value
+	<code>data</code>(Array), <code>pos</code>(nil|Natural) ~ value
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	table.insert
 </td><td>
-	data(Array), pos(nil|Natural) ~ value
+	<code>data</code>(Array), <code>pos</code>(nil|Natural) ~ value
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	table.rawremove
 </td><td>
-	data(Array), pos(nil|Natural)
+	<code>data</code>(Array), <code>pos</code>(nil|Natural)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	table.remove
 </td><td>
-	data(Array), pos(nil|Natural)
+	<code>data</code>(Array), <code>pos</code>(nil|Natural)
 </td><td>
-	value
+	<code>value</code>
 </td></tr></table>
