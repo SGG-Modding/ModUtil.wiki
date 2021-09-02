@@ -3,145 +3,145 @@ Members accessible via the ModUtil table
 <table><tr><td>
 	IndexArray.Wrap
 </td><td>
-	base(table), index(Array), wrap((base,...)->(...)), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>wrap</code>((<code>base</code>,...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Context.Wrap
 </td><td>
-	base(table), index(Array), context(()->()), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Context.Wrap.Static
 </td><td>
-	base(table), index(Array), context(()->()), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Decorate
 </td><td>
-	base(table), index(Array), deco((base)->(post)), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>deco</code>((<code>base</code>)->(<code>post</code>)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Decorate.Pop
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Decorate.Refresh
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Override
 </td><td>
-	base(table), index(Array), value, mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>value</code>, <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Restore
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Overriden
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	IndexArray.Original
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	IndexArray.ReferFunction
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	IndexArray.ReferTable
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	table(*table)
+	<code>table</code>(*table)
 </td></tr><tr><td>
 	Path.Wrap
 </td><td>
-	path(Path), wrap((base,...)->(...)), mod(Mod)
+	<code>path</code>(Path), <code>wrap</code>((<code>base</code>,...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Context.Wrap
 </td><td>
-	path(Path), context(()->()), mod(Mod)
+	<code>path</code>(Path), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Context.Wrap.Static
 </td><td>
-	path(Path), context(()->()), mod(Mod)
+	<code>path</code>(Path), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Decorate
 </td><td>
-	path(Path), deco((base)->(post)), mod(Mod)
+	<code>path</code>(Path), <code>deco</code>((<code>base</code>)->(<code>post</code>)), <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Decorate.Pop
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Decorate.Refresh
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Override
 </td><td>
-	path(Path), value, mod(Mod)
+	<code>path</code>(Path), <code>value</code>, <code>mod</code>(Mod)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Restore
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Overriden
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	Path.Original
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	Path.ReferFunction
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	Path.ReferTable
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	table(*table)
+	<code>table</code>(*table)
 </td></tr></table>
