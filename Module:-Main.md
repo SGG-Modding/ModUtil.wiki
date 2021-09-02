@@ -6,7 +6,7 @@ This module relates to operations that rely on being performed after "Content/Sc
 	<a id="user-content-tables-moddata" href="#tables-moddata" aria-hidden="true">Mod.Data</a>
 </td><td colspan="2">
 	Special proxy for the <code>ModData</code> global table as a save-safety preserving interface
-</td></tr><tr><td>
+</td></tr></table><table><tr><td>
 	<a id="user-content-functions-modregister" href="#functions-modregister" aria-hidden="true">Mod.Register</a>
 </td><td>
 	<code>modName</code>(string) ~ <code>parent</code>(nil|table)
