@@ -11,7 +11,7 @@ This module relates to operations that rely on being performed after Main.lua fi
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Creates a new table with ModUtil.Mod as its fallback metamethod, and assignes it to the field [modName] in the parent (or global) table, and associates the path to the table as an identifier of it.
+	Creates a new table with ModUtil.Mod as its fallback metamethod, and assigns it to the field [modName] in the parent (or global) table, and associates the path to the table as an identifier of it.
 </td></tr><tr><td>
 	Entangled.ModData
 </td><td>
