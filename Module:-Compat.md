@@ -80,13 +80,13 @@ This way old mods using this outdated interface will not immediately break in mo
 </td><td>
 	...(string)
 </td><td>
-	#
+	
 </td></tr><tr><td>
 	<a id="user-content-debugprint" href="#debugprint" aria-hidden="true">DebugPrint</a>
 </td><td>
 	...(string)
 </td><td>
-	#
+	
 </td></tr><tr><td>
 	<a id="user-content-printtraceback" href="#printtraceback" aria-hidden="true">PrintTraceback</a>
 </td><td>
@@ -146,7 +146,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td><td>
 	...(Array)
 </td><td>
-	#<code>out</code>(Array)
+	<code>out</code>(Array)
 </td></tr><tr><td>
 	<a id="user-content-pathtoindexarray" href="#pathtoindexarray" aria-hidden="true">PathToIndexArray</a>
 </td><td>
@@ -231,12 +231,10 @@ This way old mods using this outdated interface will not immediately break in mo
 	<code>map</code>((in)->(out)), ...
 </td><td>
 	...
+</td></tr><tr><td>
+	<a id="user-content-stackedupvalues" href="#stackedupvalues" aria-hidden="true">StackedUpValues</a>
 </td><td>
-	#
-</td><td>
-	StackedUpValues
-</td><td>
-	#<code>func</code>((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
 	<code>ups</code>(*table)
 </td></tr><tr><td>
