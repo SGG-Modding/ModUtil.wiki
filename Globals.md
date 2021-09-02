@@ -9,7 +9,7 @@
 </td><td>
 	table
 </td><td>
-	Raw global table
+	Raw global table (original _G)
 </td></tr></table><table><tr><td>
 	<a id="user-content-func-rawnext" href="#func-rawnext" aria-hidden="true">rawnext</a>
 </td><td>
