@@ -2,8 +2,6 @@
 
 Members accessible via the ModUtil table.
 
-Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, etc. is not yet documented.
-
 ---
 ## Components
 * [Globals](Globals)
