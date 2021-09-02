@@ -19,583 +19,583 @@ The following show the type signatures of the various functions.
 <table><tr><td>
 	Proxy
 </td><td>
-	data(table), meta(nil|table)
+	<code>data</code>(table), <code>meta</code>(nil|table)
 </td><td>
-	proxy(*table)
+	<code>proxy</code>(*table)
 </td></tr><tr><td>
 	Raw
 </td><td>
-	obj(table)
+	<code>obj</code>(table)
 </td><td>
-	raw(*table)
+	<code>raw</code>(*table)
 </td></tr><tr><td>
 	Callable
 </td><td>
-	obj(table|((...)->(...)))
+	<code>obj</code>(table|((...)->(...)))
 </td><td>
-	callable(boolean)
+	<code>callable</code>(boolean)
 </td></tr><tr><td>
 	Callable.Get
 </td><td>
-	obj(table|((...)->(...)))
+	<code>obj</code>(table|((...)->(...)))
 </td><td>
-	parent(nil|table), func(nil|(self,...)->(...))
+	<code>parent</code>(nil|table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Callable.Set
 </td><td>
-	obj(table), func(nil|(self,...)->(...))
+	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	parent(nil|*table), func(nil|(self,...)->(...))
+	<code>parent</code>(nil|*table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Callable.Map
 </td><td>
-	obj(table), func(nil|(self,...)->(...))
+	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	parent(nil|*table), func(nil|(self,...)->(...))
+	<code>parent</code>(nil|*table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Callable.Func.Get
 </td><td>
-	obj(table|((...)->(...)))
+	<code>obj</code>(table|((...)->(...)))
 </td><td>
-	func(nil|(self,...)->(...))
+	<code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Callable.Func.Set
 </td><td>
-	obj(table), func(nil|(self,...)->(...))
+	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	func(nil|(self,...)->(...))
+	<code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Callable.Func.Map
 </td><td>
-	obj(table), func(nil|(self,...)->(...))
+	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	func(nil|(self,...)->(...))
+	<code>func</code>(nil|(self,...)->(...))
 </td></tr><tr><td>
 	Args.Map
 </td><td>
-	map((in)->(out)), ...
+	<code>map</code>((<code>in</code>)->(<code>out</code>)), ...
 </td><td>
 	...
 </td></tr><tr><td>
 	Args.Take
 </td><td>
-	n(Natural), ...
+	<code>n</code>(Natural), ...
 </td><td>
 	...
 </td></tr><tr><td>
 	Args.Drop
 </td><td>
-	n(Natural), ...
+	<code>n</code>(Natural), ...
 </td><td>
 	...
 </td></tr><tr><td>
 	Table.Map
 </td><td>
-	tbl(table), map((in)->(out))
+	<code>tbl</code>(table), <code>map</code>((in)->(out))
 </td><td>
-	out(tbl)
+	<code>out</code>(tbl)
 </td></tr><tr><td>
 	Table.Mutate
 </td><td>
-	tbl(table), map((in)->(out))
+	<code>tbl</code>(table), <code>map</code>((in)->(out))
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Table.Replace
 </td><td>
-	target(table), data(table)
+	<code>target</code>(table), <code>data</code>(table)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Table.UnKeyed
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td><td>
-	keyed(boolean)
+	<code>keyed</code>(boolean)
 </td></tr><tr><td>
 	String.Join
 </td><td>
-	sep(string), ...(string)
+	<code>sep</code>(string), ...(string)
 </td><td>
-	out(string)
+	<code>out</code>(string)
 </td></tr><tr><td>
 	String.Chunk
 </td><td>
-	text(string), chunkSize(Natural), maxChunks(Natural)
+	<code>text</code>(string), <code>chunkSize</code>(Natural), <code>maxChunks</code>(Natural)
 </td><td>
-	chunks(Array{string})
+	<code>chunks</code>(Array{string})
 </td></tr><tr><td>
 	ToString
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Address
 </td><td>
-	object(table|(...)->(...)|thread|userdata)
+	<code>object</code>(table|(...)->(...)|thread|userdata)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Static
 </td><td>
-	object(table|(...)->(...)|thread|userdata)
+	<code>object</code>(table|(...)->(...)|thread|userdata)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Value
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Key
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.TableKeys
 </td><td>
-	object(table)
+	<code>object</code>(table)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Shallow
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Deep
 </td><td>
-	object, seen(nil|table)
+	<code>object</code>, <code>seen</code>(nil|table)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Deep.NoNamespaces
 </td><td>
-	object, seen(nil|table)
+	<code>object</code>, <code>seen</code>(nil|table)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	ToString.Deep.Namespaces
 </td><td>
-	object, seen(nil|table)
+	<code>object</code>, <code>seen</code>(nil|table)
 </td><td>
-	repr(string)
+	<code>repr</code>(string)
 </td></tr><tr><td>
 	Print
 </td><td>
 	...
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.ToFile
 </td><td>
-	file(string|File), ...
+	<code>file</code>(string|File), ...
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.Debug
 </td><td>
 	...
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.Traceback
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.DebugInfo
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.Namespaces
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Print.Variables
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	DebugCall
 </td><td>
-	func((...)->(...)), ...
+	<code>func</code>((...)->(...)), ...
 </td><td>
 	...
 </td></tr><tr><td>
 	Array.Slice
 </td><td>
-	state(Array), start(Integer|nil), stop(Integer|nil), step(Integer|nil)
+	<code>state</code>(Array), <code>start</code>(Integer|nil), <code>stop</code>(Integer|nil), <code>step</code>(Integer|nil)
 </td><td>
-	slice(Array)
+	<code>slice</code>(Array)
 </td></tr><tr><td>
 	Array.Copy
 </td><td>
-	data(Array)
+	<code>data</code>(Array)
 </td><td>
-	copy(Array)
+	<code>copy</code>(Array)
 </td></tr><tr><td>
 	Array.Join
 </td><td>
 	...(Array)
 </td><td>
-	out(Array)
+	<code>out</code>(Array)
 </td></tr><tr><td>
 	Table.Copy
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td><td>
-	copy(table)
+	<code>copy</code>(table)
 </td></tr><tr><td>
 	Table.Copy.Deep
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td><td>
-	copy(table)
+	<code>copy</code>(table)
 </td></tr><tr><td>
 	Table.Clear
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td></tr><tr><td>
 	Table.Transpose
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td><td>
-	flipped(table)
+	<code>flipped</code>(table)
 </td></tr><tr><td>
 	Table.Flip
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td><td>
-	data(table)
+	<code>data</code>(table)
 </td></tr><tr><td>
 	Table.NilMerge
 </td><td>
-	in(table), nil(table)
+	<code>in</code>(table), <code>nil</code>(table)
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td></tr><tr><td>
 	Table.Merge
 </td><td>
-	in(table), set(table)
+	<code>in</code>(table), <code>set</code>(table)
 </td><td>
-	in(table)
+	<code>in</code>(table)
 </td></tr><tr><td>
 	IndexArray.Get
 </td><td>
-	base(table), index(table)
+	<code>base</code>(table), <code>index</code>(table)
 </td><td>
-	result
+	<code>result</code>
 </td></tr><tr><td>
 	IndexArray.Set
 </td><td>
-	base(table), index(Array), value
+	<code>base</code>(table), <code>index</code>(Array), <code>value</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	IndexArray.Map
 </td><td>
-	base(table), index(Array)
+	<code>base</code>(table), <code>index</code>(Array)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Join
 </td><td>
 	...(Path)
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td></tr><tr><td>
 	Path.Map
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.IndexArray
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	index(Array)
+	<code>index</code>(Array)
 </td></tr><tr><td>
 	Path.Get
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	result
+	<code>result</code>
 </td></tr><tr><td>
 	Path.Set
 </td><td>
-	path(Path), value
+	<code>path</code>(Path), <code>value</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Path.Map
 </td><td>
-	path(Path)
+	<code>path</code>(Path)
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	StackLevel
 </td><td>
-	level(nil|Natural)
+	<code>level</code>(nil|Natural)
 </td><td>
-	info(nil|*table)
+	<code>info</code>(nil|*table)
 </td></tr><tr><td>
 	StackLevels
 </td><td>
-	level(nil|Natural)
+	<code>level</code>(nil|Natural)
 </td><td>
-	info(nil|*table)
+	<code>info</code>(nil|*table)
 </td></tr><tr><td>
 	UpValues
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	UpValues.Ids
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	UpValues.Values
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	UpValues.Names
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	UpValues.Stacked
 </td><td>
-	func((...)->(...)|Natural|nil)
+	<code>func</code>((...)->(...)|Natural|nil)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	Locals
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	Locals.Values
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	Locals.Names
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	Locals.Stacked
 </td><td>
-	level(Natural|nil)
+	<code>level</code>(Natural|nil)
 </td><td>
-	locals(*table)
+	<code>locals</code>(*table)
 </td></tr><tr><td>
 	Entangled.Union
 </td><td>
 	...(table)
 </td><td>
-	union(*table)
+	<code>union</code>(*table)
 </td></tr><tr><td>
 	Entangled.Union.Add
 </td><td>
-	union(*table), ...(table)
+	<code>union</code>(*table), ...(table)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Entangled.Union.Sub
 </td><td>
-	union(*table), ...(table)
+	<code>union</code>(*table), ...(table)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Entangled.Map
 </td><td>
-	--
+	
 </td><td>
-	pair(table{*table})
+	<code>pair</code>(table{*table})
 </td></tr><tr><td>
 	Entangled.Map.Unique
 </td><td>
-	--
+	
 </td><td>
-	pair(table{*table})
+	<code>pair</code>(table{*table})
 </td></tr><tr><td>
 	Context
 </td><td>
-	prep((info)->(...)), post((info)->(...))
+	<code>prep</code>((<code>info</code>)->(...)), <code>post</code>((<code>info</code>)->(...))
 </td><td>
-	context(*table)
+	<code>context</code>(*table)
 </td></tr><tr><td>
 	Context.Data
 </td><td>
-	data(table), context(()->())
+	<code>data</code>(table), <code>context</code>(()->())
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Context.Meta
 </td><td>
-	object, context(()->())
+	<code>object</code>, <code>context</code>(()->())
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Context.Call
 </td><td>
-	func((...)->(...)), context(()->())
+	<code>func</code>((...)->(...)), <code>context</code>(()->())
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Context.Wrap
 </td><td>
-	func((...)->(...)), context(()->()), mod(Mod)
+	<code>func</code>((...)->(...)), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Context.Wrap.Static
 </td><td>
-	func((...)->(...)), context(()->()), mod(Mod)
+	<code>func</code>((...)->(...)), <code>context</code>(()->()), <code>mod</code>(Mod)
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Node.New
 </td><td>
-	parent(table), key(~nil)
+	<code>parent</code>(table), <code>key</code>(~nil)
 </td><td>
-	tbl(table)
+	<code>tbl</code>(table)
 </td></tr><tr><td>
 	Node.Data.Meta.New
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	meta(table)
+	<code>meta</code>(table)
 </td></tr><tr><td>
 	Node.Data.Meta.Get
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	meta(table)
+	<code>meta</code>(table)
 </td></tr><tr><td>
 	Node.Data.Meta.Set
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Node.Data.Call.New
 </td><td>
-	object(table|(...)->(...))
+	<code>object</code>(table|(...)->(...))
 </td><td>
-	parent(nil|table), func(nil|(self,...)->(...))
+	<code>parent</code>(nil|table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Node.Data.Call.Get
 </td><td>
-	object(table|(...)->(...))
+	<code>object</code>(table|(...)->(...))
 </td><td>
-	parent(nil|table), func(nil|(self,...)->(...))
+	<code>parent</code>(nil|table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Node.Data.Call.Set
 </td><td>
-	object(table|(...)->(...)), func(nil|(self,...)->(...))
+	<code>object</code>(table|(...)->(...)), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	success(boolean)
+	<code>success</code>(boolean)
 </td></tr><tr><td>
 	Node.Data.UpValues.New
 </td><td>
-	func((...)->(...)
+	<code>func</code>((...)->(...)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	Node.Data.UpValues.Get
 </td><td>
-	func((...)->(...)
+	<code>func</code>((...)->(...)
 </td><td>
-	ups(*table)
+	<code>ups</code>(*table)
 </td></tr><tr><td>
 	Node.Data.UpValues.Set
 </td><td>
-	--
+	
 </td><td>
-	--
+	
 </td></tr><tr><td>
 	Decorate
 </td><td>
-	base, deco((base)->(post)), mod(Mod)
+	<code>base</code>, <code>deco</code>((<code>base</code>)->(<code>post</code>)), <code>mod</code>(Mod)
 </td><td>
-	post
+	<code>post</code>
 </td></tr><tr><td>
 	Wrap
 </td><td>
-	base, wrap((base,...)->(...)), mod(Mod)
+	<code>base</code>, <code>wrap</code>((<code>base</code>,...)->(...)), <code>mod</code>(Mod)
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	Decorate.Pop
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	base
+	<code>base</code>
 </td></tr><tr><td>
 	Decorate.Refresh
 </td><td>
-	base
+	<code>base</code>
 </td><td>
-	refbase
+	<code>refbase</code>
 </td></tr><tr><td>
 	Override
 </td><td>
-	base, value, mod(Mod)
+	<code>base</code>, <code>value</code>, <code>mod</code>(Mod)
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	Restore
 </td><td>
-	base
+	<code>base</code>
 </td><td>
-	refbase
+	<code>refbase</code>
 </td></tr><tr><td>
 	Overriden
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	Original
 </td><td>
-	object
+	<code>object</code>
 </td><td>
-	value
+	<code>value</code>
 </td></tr><tr><td>
 	ReferFunction
 </td><td>
-	get((...)->(obj)), ...
+	<code>get</code>((...)->(<code>obj</code>)), ...
 </td><td>
-	func((...)->(...))
+	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	ReferTable
 </td><td>
-	get((...)->(obj)), ...
+	<code>get</code>((...)->(<code>obj</code>)), ...
 </td><td>
-	table(*table)
+	<code>table</code>(*table)
 </td></tr></table>
