@@ -1,6 +1,18 @@
+# Mod Utility
+
 Members accessible via the ModUtil table.
 
 Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, etc. is not yet documented.
+
+---
+## Components
+* [Globals](Globals)
+* [Module: Main](Module%3A%20Main)
+* [Module: Extra](Module%3A%20Extra)
+* [Module: Hades](Module%3A%20Hades)
+* [Module: Compat](Module%3A%20Compat)
+
+## Notation
 
 Base lua types: nil, boolean, number, string, table, thread, userdata, function (shown as type (ARGUMENTS)->(RETURNS))   
 Extra types defined for greater specificity:
@@ -14,6 +26,7 @@ Extra types defined for greater specificity:
 * File: file userdata (used by the io package)
 * Button, Obstacle, Screen, Screen.Component: Hades specific objects   
 
+## Functions
 The following show the type signatures of the various functions.   
 
 <table><tr><td>
