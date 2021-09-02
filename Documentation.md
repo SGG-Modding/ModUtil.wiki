@@ -14,12 +14,12 @@ Note: functionality tied to special tables such as Identifiers, Node, Mod.Data, 
 
 ## Notation
 
-Base lua types: nil, boolean, number, string, table, thread, userdata, function (shown as type (ARGUMENTS)->(RETURNS))   
+Base lua types: nil, boolean, number, string, thread, userdata, table (with modifiers for [KEYTYPES]{VALUETYPES}) function (shown as type (ARGUMENTS)->(RETURNS))   
 Extra types defined for greater specificity:
 * ~nil: anything that isn't nil    
 * *table: a table with a modified metatable
-* Natural: 1,2,3... (positive integers)   
-* Integer: ...-2,-1,0,-1,2... (integers)   
+* Int: ...-2,-1,0,-1,2... (integers)
+* +Int: 1,2,3... (positive integers)
 * Array: tables with only Natural keys and all such keys between 1 and #table inclusive are not nil   
 * Path: String keys joined by single periods to mimic the shape of nested table fields   
 * Mod: A table registered as a mod, produced by ModUtil.Mod.Register   
