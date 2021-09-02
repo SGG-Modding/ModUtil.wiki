@@ -69,7 +69,7 @@ The following show the type signatures of the various functions.
 </td><td>
 	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
-	<code>func</code>(nil|(self,...)->(...))
+	<code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
 	Args.Map
 </td><td>
