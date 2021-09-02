@@ -270,7 +270,7 @@ This way old mods using this outdated interface will not immediately break in mo
 </td></tr><tr><td>
 	WrapWithinFunction
 </td><td>
-	<code>base</code>(table), <code>index</code>(Array), <code>env</code>(Array), <code>wrap</code>((<code>base</code>, ...)->(...)), mod(Mod)
+	<code>base</code>(table), <code>index</code>(Array), <code>env</code>(Array), <code>wrap</code>((<code>base</code>, ...)->(...)), <code>mod</code>(Mod)
 </td><td>
 	<code>success</code>(boolean)
 </td></tr><tr><td>
