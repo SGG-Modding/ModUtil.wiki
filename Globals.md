@@ -10,9 +10,7 @@
 	table
 </td><td>
 	Raw global table
-</td></tr><tr><td>
-	---
-</td></tr><tr><td>
+</td></tr></table><table><tr><td>
 	<a id="user-content-func-rawnext" href="#func-rawnext" aria-hidden="true">rawnext</a>
 </td><td>
 	<code>obj</code>(table) <code>key</code>
