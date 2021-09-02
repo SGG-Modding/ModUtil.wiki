@@ -30,7 +30,7 @@ Extra types defined for greater specificity:
 The following show the type signatures of the various functions.   
 
 <table><tr><td>
-	Proxy
+	<a id="user-content-proxy" href="#proxy" aria-hidden="true">Proxy</a>
 </td><td>
 	<code>data</code>(table), <code>meta</code>(nil|table)
 </td><td>
