@@ -18,6 +18,8 @@ Base lua types:
 Extra types defined for greater specificity:
 * ~nil: anything that isn't nil    
 * *table: a table with a modified metatable
+* Val: nil|boolean|number|string
+* Ref: table|thread|userdata|(...)->(...)
 * Int: ...-2,-1,0,-1,2... (integers)
 * +Int: 1,2,3... (positive integers)
 * Array: tables with only Natural keys and all such keys between 1 and #table inclusive are not nil   
@@ -33,37 +35,37 @@ Members accessible via the ModUtil table.
 <table><tr><td>
 	<a id="user-content-data-modsdata" href="#data-modsdata" aria-hidden="true">Mods.Data</a>
 </td><td>
-	*table
+	*table[Path]{Mod}
 </td><td>
-	Map from path to mod object for registered mods
+	Collection of all the registered mods by their canonical path
 </td></tr><tr><td>
 	<a id="user-content-data-modsinverse" href="#data-modsinverse" aria-hidden="true">Mods.Inverse</a>
 </td><td>
-	*table
+	*table[Mod]{Path}
 </td><td>
-	Map from mod object to path for registered mods
+	Lookup of the canonical path by mod object
 </td></tr><tr><td>
 	<a id="user-content-data-identifiersdata" href="#data-identifiersdata" aria-hidden="true">Identifiers.Data</a>
 </td><td>
-	*table
+	*table[Ref]{string}
 </td><td>
 	Map from object to associated name (name is part of the object's string representation)
 </td></tr><tr><td>
 	<a id="user-content-data-identifiersinverse" href="#data-identifiersinverse" aria-hidden="true">Identifiers.Inverse</a>
 </td><td>
-	*table
+	*table[string]{Ref}
 </td><td>
 	Map from name to associated object (name is part of the object's string representation)
 </td></tr><tr><td>
 	<a id="user-content-data-nodedata" href="#data-nodedata" aria-hidden="true">Node.Data</a>
 </td><td>
-	*table
+	*table[string]{*table}
 </td><td>
 	Collection of traversal nodes for use as special keys in index arrays
 </td></tr><tr><td>
 	<a id="user-content-data-nodeinverse" href="#data-nodeinverse" aria-hidden="true">Node.Inverse</a>
 </td><td>
-	*table
+	*table{*table}[string]
 </td><td>
 	Lookup table of traversal nodes to distinguish them from regular keys
 </td></tr></table><table><tr><td>
@@ -81,13 +83,13 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	<a id="user-content-func-callable" href="#func-callable" aria-hidden="true">Callable</a>
 </td><td>
-	<code>obj</code>(table|((...)->(...)))
+	<code>obj</code>(table|(...)->(...))
 </td><td>
 	<code>callable</code>(boolean)
 </td></tr><tr><td>
 	<a id="user-content-func-callableget" href="#func-callableget" aria-hidden="true">Callable.Get</a>
 </td><td>
-	<code>obj</code>(table|((...)->(...)))
+	<code>obj</code>(table|(...)->(...))
 </td><td>
 	<code>parent</code>(nil|table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
