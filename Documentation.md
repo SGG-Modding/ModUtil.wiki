@@ -8,9 +8,11 @@
 
 ## Notation
 
+Types can be joined by | to indicate multiple suitable types
+
 Base lua types:    
 * nil, boolean, number, string, thread, userdata    
-* table (with [KEYTYPES] and {VALUETYPES})     
+* table (with [KEYTYPES] and {VALUETYPES} if relevant)     
 * function (shown as type (ARGUMENTS)->(RETURNS))    
 
 Extra types defined for greater specificity:
