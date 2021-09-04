@@ -515,9 +515,9 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	<a id="user-content-func-contextcall" href="#func-contextcall" aria-hidden="true">Context.Call</a>
 </td><td>
-	<code>func</code>((...)->(...)), <code>context</code>(()->())
+	<code>func</code>((...)->(...)), <code>context</code>(()->()), ...
 </td><td>
-	
+	...
 </td></tr><tr><td>
 	<a id="user-content-func-contextwrap" href="#func-contextwrap" aria-hidden="true">Context.Wrap</a>
 </td><td>
