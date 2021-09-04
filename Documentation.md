@@ -593,51 +593,63 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	<a id="user-content-func-decorate" href="#func-decorate" aria-hidden="true">Decorate</a>
 </td><td>
-	<code>base</code>, <code>deco</code>((<code>base</code>)->(<code>post</code>)), <code>mod</code>(Mod)
+	<code>base</code>(Ref), <code>deco</code>((<code>base</code>(Ref))->(<code>post</code>(Ref))), <code>mod</code>(Mod)
 </td><td>
-	<code>post</code>
-</td></tr><tr><td>
-	<a id="user-content-func-wrap" href="#func-wrap" aria-hidden="true">Wrap</a>
-</td><td>
-	<code>base</code>, <code>wrap</code>((<code>base</code>,...)->(...)), <code>mod</code>(Mod)
-</td><td>
-	<code>func</code>((...)->(...))
+	<code>post</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-decoratepop" href="#func-decoratepop" aria-hidden="true">Decorate.Pop</a>
 </td><td>
-	<code>object</code>
+	<code>object</code>(Ref)
 </td><td>
-	<code>base</code>
+	<code>base</code>(Ref)
+</td></tr><tr><td>
+	<a id="user-content-func-decorateinject" href="#func-decorateinject" aria-hidden="true">Decorate.Inject</a>
+</td><td>
+	<code>base</code>(Ref), <code>deco</code>((<code>base</code>(Ref))->(<code>post</code>(Ref))), <code>mod</code>(Mod)
+</td><td>
+	<code>post</code>(Ref)
+</td></tr><tr><td>
+	<a id="user-content-func-decorateeject" href="#func-decorateeject" aria-hidden="true">Decorate.Eject</a>
+</td><td>
+	<code>object</code>(Ref)
+</td><td>
+	<code>base</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-decoraterefresh" href="#func-decoraterefresh" aria-hidden="true">Decorate.Refresh</a>
 </td><td>
-	<code>base</code>
+	<code>base</code>(Ref)
 </td><td>
-	<code>refbase</code>
+	<code>refbase</code>(Ref)
+</td></tr><tr><td>
+	<a id="user-content-func-wrap" href="#func-wrap" aria-hidden="true">Wrap</a>
+</td><td>
+	<code>base</code>((...)->(...)), <code>wrap</code>((<code>base</code>((...)->(...)),...)->(...)), <code>mod</code>(Mod)
+</td><td>
+	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	<a id="user-content-func-override" href="#func-override" aria-hidden="true">Override</a>
 </td><td>
-	<code>base</code>, <code>value</code>, <code>mod</code>(Mod)
+	<code>base</code>(Ref), <code>value</code>(Ref), <code>mod</code>(Mod)
 </td><td>
-	<code>value</code>
+	<code>value</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-restore" href="#func-restore" aria-hidden="true">Restore</a>
 </td><td>
-	<code>base</code>
+	<code>base</code>(Ref)
 </td><td>
-	<code>refbase</code>
+	<code>refbase</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-overriden" href="#func-overriden" aria-hidden="true">Overriden</a>
 </td><td>
-	<code>object</code>
+	<code>object</code>(Ref)
 </td><td>
-	<code>value</code>
+	<code>value</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-original" href="#func-original" aria-hidden="true">Original</a>
 </td><td>
-	<code>object</code>
+	<code>object</code>(Ref)
 </td><td>
-	<code>value</code>
+	<code>value</code>(Ref)
 </td></tr><tr><td>
 	<a id="user-content-func-referfunction" href="#func-referfunction" aria-hidden="true">ReferFunction</a>
 </td><td>
