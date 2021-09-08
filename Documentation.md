@@ -77,7 +77,7 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Creates a <code>proxy</code> of <code>data</code> using <code>meta</code> to define the interface (<code>meta</code> accesses <code>data</code> via ModUtil.Internal.objectData)
+	Creates a <code>proxy</code> of <code>data</code> using <code>meta</code> to define the interface (<code>meta</code> accesses <code>data</code> via <code>ModUtil.Internal.objectData</code> so generally should only be a member of <code>ModUtil.Metatables</code>)
 </td></tr><tr><td>
 	<a id="user-content-func-raw" href="#func-raw" aria-hidden="true">Raw</a>
 </td><td>
