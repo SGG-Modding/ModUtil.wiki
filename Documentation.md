@@ -75,11 +75,19 @@ Members accessible via the ModUtil table.
 </td><td>
 	<code>proxy</code>(*table)
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Creates a <code>proxy</code> of <code>data</code> using <code>meta</code> to define the interface (<code>meta</code> accesses <code>data</code> via ModUtil.Internal.objectData)
+</td></tr><tr><td>
 	<a id="user-content-func-raw" href="#func-raw" aria-hidden="true">Raw</a>
 </td><td>
 	<code>obj</code>(table)
 </td><td>
 	<code>raw</code>(*table)
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Creates a proxy <code>raw</code> of <code>obj</code>, where table operations ignore the metatable of <code>obj</code>
 </td></tr><tr><td>
 	<a id="user-content-func-callable" href="#func-callable" aria-hidden="true">Callable</a>
 </td><td>
@@ -87,11 +95,19 @@ Members accessible via the ModUtil table.
 </td><td>
 	<code>callable</code>(boolean)
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Checks if <code>obj</code> is callable (either a function or has the __call metamethod mapped to a callable).
+</td></tr><tr><td>
 	<a id="user-content-func-callableget" href="#func-callableget" aria-hidden="true">Callable.Get</a>
 </td><td>
 	<code>obj</code>(table|(...)->(...))
 </td><td>
 	<code>parent</code>(nil|table), <code>func</code>(nil|(<code>self</code>,...)->(...))
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Gets the function <code>func</code> that the callable <code>obj</code> uses, along with the mutable <code>parent</code> non-function callable if it exists.
 </td></tr><tr><td>
 	<a id="user-content-func-callableset" href="#func-callableset" aria-hidden="true">Callable.Set</a>
 </td><td>
@@ -99,11 +115,19 @@ Members accessible via the ModUtil table.
 </td><td>
 	<code>parent</code>(nil|*table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Sets the __call metamethod of <code>obj</code> to <code>func</code> (<code>obj</code> becomes the <code>parent</code> to <code>func</code> in this sense)
+</td></tr><tr><td>
 	<a id="user-content-func-callablemap" href="#func-callablemap" aria-hidden="true">Callable.Map</a>
 </td><td>
-	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
+	<code>obj</code>(table), <code>map</code>((<code>func</code>,...)->(<code>newfunc</code>)), ...
 </td><td>
-	<code>parent</code>(nil|*table), <code>func</code>(nil|(<code>self</code>,...)->(...))
+	<code>parent</code>(nil|*table), <code>newfunc</code>(nil|(<code>self</code>,...)->(...))
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Changes the function <code>func</code> the callable <code>obj</code> uses into <code>newfunc</code> by applying <code>map</code> and mutating <code>parent</code>
 </td></tr><tr><td>
 	<a id="user-content-func-callablefuncget" href="#func-callablefuncget" aria-hidden="true">Callable.Func.Get</a>
 </td><td>
@@ -111,17 +135,29 @@ Members accessible via the ModUtil table.
 </td><td>
 	<code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Gets the function <code>func</code> that the callable <code>obj</code> uses
+</td></tr><tr><td>
 	<a id="user-content-func-callablefuncset" href="#func-callablefuncset" aria-hidden="true">Callable.Func.Set</a>
 </td><td>
 	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
 </td><td>
 	<code>func</code>(nil|(<code>self</code>,...)->(...))
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Sets the __call metamethod of <code>obj</code> to <code>func</code>
+</td></tr><tr><td>
 	<a id="user-content-func-callablefuncmap" href="#func-callablefuncmap" aria-hidden="true">Callable.Func.Map</a>
 </td><td>
-	<code>obj</code>(table), <code>func</code>(nil|(<code>self</code>,...)->(...))
+	<code>obj</code>(table), <code>map</code>((<code>func</code>,...)->(<code>newfunc</code>)), ...
 </td><td>
 	<code>func</code>(nil|(<code>self</code>,...)->(...))
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Changes the function <code>func</code> the callable <code>obj</code> uses into <code>newfunc</code> by applying <code>map</code>
 </td></tr><tr><td>
 	<a id="user-content-func-argsmap" href="#func-argsmap" aria-hidden="true">Args.Map</a>
 </td><td>
@@ -129,11 +165,19 @@ Members accessible via the ModUtil table.
 </td><td>
 	...
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Applies <code>map</code> to each argument and returns the results
+</td></tr><tr><td>
 	<a id="user-content-func-argstake" href="#func-argstake" aria-hidden="true">Args.Take</a>
 </td><td>
 	<code>n</code>(+Int), ...
 </td><td>
 	...
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Returns only the first <code>n</code> arguments
 </td></tr><tr><td>
 	<a id="user-content-func-argsdrop" href="#func-argsdrop" aria-hidden="true">Args.Drop</a>
 </td><td>
@@ -141,11 +185,19 @@ Members accessible via the ModUtil table.
 </td><td>
 	...
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Skips over the first <code>n</code> arguments and returns the rest
+</td></tr><tr><td>
 	<a id="user-content-func-tablemap" href="#func-tablemap" aria-hidden="true">Table.Map</a>
 </td><td>
 	<code>tbl</code>(table), <code>map</code>((in)->(out))
 </td><td>
 	<code>out</code>(tbl)
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Creates a new table <code>out</code> comprised of applying <code>map</code> to each value of <code>tbl</code> 
 </td></tr><tr><td>
 	<a id="user-content-func-tablemutate" href="#func-tablemutate" aria-hidden="true">Table.Mutate</a>
 </td><td>
@@ -153,17 +205,29 @@ Members accessible via the ModUtil table.
 </td><td>
 	
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Modifies <code>tbl</code> by setting each value to its result after applying <code>map</code>
+</td></tr><tr><td>
 	<a id="user-content-func-tablereplace" href="#func-tablereplace" aria-hidden="true">Table.Replace</a>
 </td><td>
 	<code>target</code>(table), <code>data</code>(table)
 </td><td>
 	
 </td></tr><tr><td>
+	
+</td><td colspan="2">
+	Modifies <code>target</code> by replacing all its entries with those from <code>data</code>
+</td></tr><tr><td>
 	<a id="user-content-func-tableunkeyed" href="#func-tableunkeyed" aria-hidden="true">Table.UnKeyed</a>
 </td><td>
-	<code>in</code>(table)
+	<code>tbl</code>(table)
 </td><td>
 	<code>keyed</code>(boolean)
+</td></tr><tr><td>
+	
+</td><td colspan="2">
+	Determines if <code>tbl</code> is suitable to use with functions designed for Arrays (the keys are all successive indices)
 </td></tr><tr><td>
 	<a id="user-content-func-stringjoin" href="#func-stringjoin" aria-hidden="true">String.Join</a>
 </td><td>
