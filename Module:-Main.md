@@ -17,7 +17,7 @@ This module relates to operations that rely on being performed after "Content/Sc
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Creates a new table <code>mod</code> with a special metatable, and assigns it to the field [<code>modName</code>] in the <code>parent</code> (or global) table, and associates the path to the table in <code>ModUtil.Identifiers</code>
+	Creates a new table <code>mod</code> with metatable <code>ModUtil.Metatables.Mod</code>, and assigns it to the field [<code>modName</code>] in the <code>parent</code> (or global) table, and associates the path to the table in <code>ModUtil.Identifiers</code>
 </td></tr><tr><td>
 	<a id="user-content-func-entangledmoddata" href="#func-entangledmoddata" aria-hidden="true">Entangled.ModData</a>
 </td><td>
