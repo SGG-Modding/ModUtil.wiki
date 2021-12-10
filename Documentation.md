@@ -19,10 +19,10 @@ Extra types defined for greater specificity:
 * ~nil: anything that isn't nil    
 * *table: a table with a modified metatable
 * Val: nil|boolean|number|string
-* Ref: table|thread|userdata|(...)->(...)
+* Ref: table|*table|thread|userdata|(...)->(...)
 * Int: ...-2,-1,0,-1,2... (integers)
 * +Int: 1,2,3... (positive integers)
-* Array: tables with only Natural keys and all such keys between 1 and #table inclusive are not nil   
+* Array: tables with only +Int keys and all such keys between 1 and #table inclusive are not nil   
 * Path: String keys joined by single periods to mimic the shape of nested table fields   
 * Mod: A table registered as a mod, produced by ModUtil.Mod.Register   
 * File: file userdata (used by the io package)
