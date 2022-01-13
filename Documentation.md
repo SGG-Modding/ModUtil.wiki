@@ -77,8 +77,7 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	
 </td><td colspan="2">
-	Creates a <code>proxy</code> of <code>data</code> using <code>meta</code> to define the interface (<code>meta</code> can keep a reference 
- to <code>data</code> beforehand or can get it from <code>ModUtil.Internal.objectData</code>[<code>proxy</code>])
+	Creates a <code>proxy</code> of <code>data</code> using <code>meta</code> to define the interface (<code>meta</code> can keep a reference to <code>data</code> beforehand or can get it from <code>ModUtil.Internal.objectData</code>[<code>proxy</code>])
 </td></tr><tr><td>
 	<a id="user-content-func-raw" href="#func-raw" aria-hidden="true">Raw</a>
 </td><td>
@@ -583,6 +582,12 @@ Members accessible via the ModUtil table.
 	<code>func</code>((...)->(...)), <code>context</code>(()->()), ...
 </td><td>
 	...
+</td></tr><tr><td>
+	<a id="user-content-func-contextenv" href="#func-contextenv" aria-hidden="true">Context.Env</a>
+</td><td>
+	<code>func</code>((...)->(...)), <code>context</code>(()->())
+</td><td>
+	
 </td></tr><tr><td>
 	<a id="user-content-func-contextwrap" href="#func-contextwrap" aria-hidden="true">Context.Wrap</a>
 </td><td>
