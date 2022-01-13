@@ -718,13 +718,13 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	<a id="user-content-func-referfunction" href="#func-referfunction" aria-hidden="true">ReferFunction</a>
 </td><td>
-	<code>get</code>((...)->(<code>obj</code>)), ...
+	<code>get</code>(()->(<code>obj</code>))
 </td><td>
 	<code>func</code>((...)->(...))
 </td></tr><tr><td>
 	<a id="user-content-func-refertable" href="#func-refertable" aria-hidden="true">ReferTable</a>
 </td><td>
-	<code>get</code>((...)->(<code>obj</code>)), ...
+	<code>get</code>(()->(<code>obj</code>))
 </td><td>
 	<code>table</code>(*table)
 </td></tr></table>
