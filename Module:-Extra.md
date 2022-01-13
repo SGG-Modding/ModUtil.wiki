@@ -13,6 +13,12 @@ Members accessible via the ModUtil table
 </td><td>
 	<code>success</code>(boolean)
 </td></tr><tr><td>
+	<a id="user-content-func-indexarraycontextenv" href="#func-indexarraycontextenv" aria-hidden="true">IndexArray.Context.Env</a>
+</td><td>
+	<code>base</code>(table), <code>index</code>(Array), <code>context</code>(()->())
+</td><td>
+	<code>success</code>(boolean)
+</td></tr><tr><td>
 	<a id="user-content-func-indexarraycontextwrap" href="#func-indexarraycontextwrap" aria-hidden="true">IndexArray.Context.Wrap</a>
 </td><td>
 	<code>base</code>(table), <code>index</code>(Array), <code>context</code>(()->()), <code>mod</code>(Mod)
@@ -100,6 +106,12 @@ Members accessible via the ModUtil table
 	<a id="user-content-func-pathwrapbottom" href="#func-pathwrapbottom" aria-hidden="true">Path.Wrap.Bottom</a>
 </td><td>
 	<code>path</code>(Path), <code>deco</code>((<code>base</code>(Ref))->(<code>post</code>(Ref))), <code>mod</code>(Mod)
+</td><td>
+	<code>success</code>(boolean)
+</td></tr><tr><td>
+	<a id="user-content-func-pathcontextenv" href="#func-pathcontextenv" aria-hidden="true">Path.Context.Env</a>
+</td><td>
+	<code>path</code>(Path), <code>context</code>(()->())
 </td><td>
 	<code>success</code>(boolean)
 </td></tr><tr><td>
