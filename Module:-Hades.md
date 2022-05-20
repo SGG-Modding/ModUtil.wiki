@@ -14,6 +14,12 @@ This module has not been refactored, the explicit functions in this module are g
 	+Int
 </td><td>
 	Number of lines of text stored in the buffer of the next fresh print stack created
+</td></tr><tr><td>
+	<a id="user-content-data-triggers" href="#data-triggers" aria-hidden="true">Triggers</a>
+</td><td>
+	*table
+</td><td>
+	Triggers refer to these tables instead of being purely anonymous, for example: "ModUtil.Hades.Triggers.OnHit.Combat.1.Call" is a path you could wrap.
 </td></tr></table><table><tr><td>
 	<a id="user-content-func-closemenu" href="#func-closemenu" aria-hidden="true">CloseMenu</a>
 </td><td>
@@ -134,10 +140,6 @@ This module has not been refactored, the explicit functions in this module are g
 	
 </td><td colspan="2">
 	Closes a Yes/No dialog, called after any of its three buttons are pressed.
-</td></tr><tr><td>
-	<a id="user-content-func-randomelement" href="#func-randomelement" aria-hidden="true">RandomElement</a>
 </td><td>
-	<code>data</code>(table), <code>rng</code>(Rng)
-</td><td>
-	<code>element</code>
+	
 </td></tr></table>
