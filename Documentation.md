@@ -6,7 +6,7 @@
 * [Module: Hades](Module%3A%20Hades)
 * [Module: Compat](Module%3A%20Compat)
 
-## Notation
+## Documentation Notation
 
 Types can be joined by | to indicate multiple suitable types
 
