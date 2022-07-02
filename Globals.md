@@ -73,25 +73,55 @@
 </td></tr><tr><td>
 	<a id="user-content-func-tablerawinsert" href="#func-tablerawinsert" aria-hidden="true">table.rawinsert</a>
 </td><td>
-	<code>data</code>(Array), <code>pos</code>(nil|+Int) ~ value
+	<code>list</code>(Array), <code>pos</code>(nil|+Int) ~ value
 </td><td>
 	
 </td></tr><tr><td>
 	<a id="user-content-func-tableinsert" href="#func-tableinsert" aria-hidden="true">table.insert</a>
 </td><td>
-	<code>data</code>(Array), <code>pos</code>(nil|+Int) ~ value
+	<code>list</code>(Array), <code>pos</code>(nil|+Int) ~ value
 </td><td>
 	
 </td></tr><tr><td>
 	<a id="user-content-func-tablerawremove" href="#func-tablerawremove" aria-hidden="true">table.rawremove</a>
 </td><td>
-	<code>data</code>(Array), <code>pos</code>(nil|+Int)
+	<code>list</code>(Array), <code>pos</code>(nil|+Int)
 </td><td>
 	<code>value</code>
 </td></tr><tr><td>
 	<a id="user-content-func-tableremove" href="#func-tableremove" aria-hidden="true">table.remove</a>
 </td><td>
-	<code>data</code>(Array), <code>pos</code>(nil|+Int)
+	<code>list</code>(Array), <code>pos</code>(nil|+Int)
 </td><td>
 	<code>value</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tablerawunpack" href="#func-tablerawunpack" aria-hidden="true">table.rawunpack</a>
+</td><td>
+	<code>list</code>(Array), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
+</td><td>
+	<code>...</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tableunpack" href="#func-tableunpack" aria-hidden="true">table.unpack</a>
+</td><td>
+	<code>list</code>(Array), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
+</td><td>
+	<code>...</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tablerawconcat" href="#func-tablerawconcat" aria-hidden="true">table.rawconcat</a>
+</td><td>
+	<code>list</code>(Array), <code>sep</code>(nil|string), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
+</td><td>
+	<code>joined(string)</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tableqrawconcat" href="#func-tableqrawconcat" aria-hidden="true">table.qrawconcat</a>
+</td><td>
+	<code>list</code>(Array), <code>sep</code>(nil|string), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
+</td><td>
+	<code>joined(string)</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tableconcat" href="#func-tableconcat" aria-hidden="true">table.concat</a>
+</td><td>
+	<code>list</code>(Array), <code>sep</code>(nil|string), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
+</td><td>
+	<code>joined(string)</code>
 </td></tr></table>
