@@ -125,12 +125,6 @@
 </td><td>
 	<code>joined(string)</code>
 </td></tr><tr><td>
-	<a id="user-content-func-tableqrawconcat" href="#func-tableqrawconcat" aria-hidden="true">table.qrawconcat</a>
-</td><td>
-	<code>list</code>(Array), <code>sep</code>(nil|string), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
-</td><td>
-	<code>joined(string)</code>
-</td></tr><tr><td>
 	<a id="user-content-func-tableconcat" href="#func-tableconcat" aria-hidden="true">table.concat</a>
 </td><td>
 	<code>list</code>(Array), <code>sep</code>(nil|string), <code>i</code>(nil|Int), <code>j</code>(nil|Int)
