@@ -279,25 +279,25 @@ Members accessible via the ModUtil table.
 </td></tr><tr><td>
 	<a id="user-content-func-tostringshallow" href="#func-tostringshallow" aria-hidden="true">ToString.Shallow</a>
 </td><td>
-	<code>object</code>
+	<code>object</code>, <code>limit</code>(nil|Nat)
 </td><td>
 	<code>repr</code>(string)
 </td></tr><tr><td>
 	<a id="user-content-func-tostringdeep" href="#func-tostringdeep" aria-hidden="true">ToString.Deep</a>
 </td><td>
-	<code>object</code>, <code>seen</code>(nil|table)
+	<code>object</code>, <code>limit</code>(nil|Nat), <code>depth</code>(nil|Nat)
 </td><td>
 	<code>repr</code>(string)
 </td></tr><tr><td>
 	<a id="user-content-func-tostringdeepnonamespaces" href="#func-tostringdeepnonamespaces" aria-hidden="true">ToString.Deep.NoNamespaces</a>
 </td><td>
-	<code>object</code>, <code>seen</code>(nil|table)
+	<code>object</code>, <code>limit</code>(nil|Nat), <code>depth</code>(nil|Nat)
 </td><td>
 	<code>repr</code>(string)
 </td></tr><tr><td>
 	<a id="user-content-func-tostringdeepnamespaces" href="#func-tostringdeepnamespaces" aria-hidden="true">ToString.Deep.Namespaces</a>
 </td><td>
-	<code>object</code>, <code>seen</code>(nil|table)
+	<code>object</code>, <code>limit</code>(nil|Nat), <code>depth</code>(nil|Nat)
 </td><td>
 	<code>repr</code>(string)
 </td></tr><tr><td>
