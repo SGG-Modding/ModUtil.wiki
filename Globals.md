@@ -59,6 +59,18 @@
 </td><td>
 	<code>iter</code>((<code>obj</code>(table),<code>idx</code>(nil|+Int))->(<code>idx</code>(nil|+Int),<code>value</code>)), <code>obj</code>(table)
 </td></tr><tr><td>
+	<a id="user-content-func-rawtostring" href="#func-rawtostring" aria-hidden="true">rawtostring</a>
+</td><td>
+	<code>obj</code>
+</td><td>
+	<code>repr(string)</code>
+</td></tr><tr><td>
+	<a id="user-content-func-tostring" href="#func-tostring" aria-hidden="true">tostring</a>
+</td><td>
+	<code>obj</code>
+</td><td>
+	<code>repr(string)</code>
+</td></tr><tr><td>
 	<a id="user-content-func-getfenv" href="#func-getfenv" aria-hidden="true">getfenv</a>
 </td><td>
 	<code>func</code>((...)->(...))
