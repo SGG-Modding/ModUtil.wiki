@@ -409,6 +409,12 @@ Members accessible via the ModUtil table.
 </td><td>
 	<code>in</code>(table)
 </td></tr><tr><td>
+	<a id="user-content-func-tablemergekeyed" href="#func-tablemergekeyed" aria-hidden="true">Table.MergeKeyed</a>
+</td><td>
+	<code>in</code>(table), <code>set</code>(table)
+</td><td>
+	<code>in</code>(table)
+</td></tr><tr><td>
 	<a id="user-content-func-indexarrayget" href="#func-indexarrayget" aria-hidden="true">IndexArray.Get</a>
 </td><td>
 	<code>base</code>(table), <code>index</code>(table)
