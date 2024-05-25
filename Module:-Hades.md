@@ -1,4 +1,4 @@
-Members accessible from the ModUtil.Hades table
+Members accessible from the ModUtil.Hades table. *In ModUtil 3, anything with a name that contains 'Menu' has been removed, and the PrintStack config has been moved to ModUtil.Config.Hades*
 
 This module has not been refactored, the explicit functions in this module are generally made obsolete by capabilities from other mods
 
